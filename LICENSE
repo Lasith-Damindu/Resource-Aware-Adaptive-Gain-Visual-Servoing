@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Lasith_Damindu
+Copyright (c) 2026 Lasith Damindu
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,15 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---------------------------------------------------------------------------
+Additional notices
+
+ros_ws/src/ra_avs/ra_avs/baselines/v1/ is a frozen copy of the CAQL /
+Q-learning agents from RL-Adaptive-Visual-Servoing v1, itself derived from
+MIT-licensed code: Copyright (c) 2025 Nicola Saltarelli. The same MIT terms
+above apply to that directory.
+
+ros_ws/src/ur_simulation_gz, ur_moveit_config, robotiq_description and
+picknik_accessories are third-party packages (Universal Robots, PickNik
+Robotics) under their own licenses, declared in their package.xml files.

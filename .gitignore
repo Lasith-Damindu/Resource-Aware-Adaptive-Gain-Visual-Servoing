@@ -1,0 +1,11 @@
+ros_ws/build/
+ros_ws/install/
+ros_ws/log/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
