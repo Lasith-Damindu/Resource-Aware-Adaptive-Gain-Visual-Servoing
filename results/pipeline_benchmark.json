@@ -1,0 +1,46 @@
+{
+  "opencv": "5.0.0",
+  "episodes": "circle x2 + ship x2, seed 31337",
+  "results": {
+    "RA-AVS balanced (ROI detection, event-triggered)": {
+      "cpu_us_per_frame": 345.1148891666495,
+      "detector_calls_frac": 0.31666666666666665,
+      "frames": 1200,
+      "detection_failures": 0,
+      "rmse_ss_px_mean": 2.3610091314074664,
+      "episodes_failed": 0
+    },
+    "RA-AVS balanced, every frame, full-frame detection": {
+      "cpu_us_per_frame": 2980.5425966666808,
+      "detector_calls_frac": 1.0,
+      "frames": 1200,
+      "detection_failures": 0,
+      "rmse_ss_px_mean": 1.818060222767096,
+      "episodes_failed": 0
+    },
+    "Fixed gain lambda=40, full-frame detection": {
+      "cpu_us_per_frame": 2923.656791666689,
+      "detector_calls_frac": 1.0,
+      "frames": 1200,
+      "detection_failures": 0,
+      "rmse_ss_px_mean": 1.5014439188996738,
+      "episodes_failed": 0
+    },
+    "Fixed gain lambda=40, ROI detection": {
+      "cpu_us_per_frame": 686.421753333315,
+      "detector_calls_frac": 1.0,
+      "frames": 1200,
+      "detection_failures": 0,
+      "rmse_ss_px_mean": 1.7066881490308892,
+      "episodes_failed": 0
+    },
+    "v1 CAQL greedy, full-frame detection (v1 pipeline)": {
+      "cpu_us_per_frame": 10700.949664166621,
+      "detector_calls_frac": 1.0,
+      "frames": 1200,
+      "detection_failures": 0,
+      "rmse_ss_px_mean": 29.67232789566018,
+      "episodes_failed": 0
+    }
+  }
+}

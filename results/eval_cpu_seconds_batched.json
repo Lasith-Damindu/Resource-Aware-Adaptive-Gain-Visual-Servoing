@@ -1,0 +1,15 @@
+{
+  "episodes_per_method": 540,
+  "cpu_s": {
+    "RA-AVS balanced": 2.1940783639999997,
+    "RA-AVS accuracy": 2.121784403,
+    "RA-AVS bal. w/o feed-forward": 1.9717280229999998,
+    "RA-AVS bal. w/o frame skipping": 2.2141214399999996,
+    "RA-AVS bal. w/o depth fusion": 2.1520594190000004,
+    "RA-AVS bal. w/o learned gain (lambda=2.5)": 2.1141544769999996,
+    "Fixed gain (tuned, lambda=40)": 1.8160723290000007,
+    "Fixed gain (lambda=5, v1 upper bound)": 1.8771697509999985,
+    "Adaptive exp. gain (tuned 32/16/5)": 1.8957065599999972
+  },
+  "note": "batched methods run all episodes vectorised; v1 agents run one by one"
+}

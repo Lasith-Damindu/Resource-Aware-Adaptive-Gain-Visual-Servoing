@@ -1,0 +1,31 @@
+# RA-AVS runtime parameters. Floats keep a decimal point.
+ra_avs_servo:
+  ros__parameters:
+    use_sim_time: true
+    controller: ra_avs          # ra_avs | fixed
+    policy: balanced            # balanced | accuracy | /abs/path/policy.npz
+    fixed_gain: 5.0
+    tag_id: 0
+    tag_side_m: 0.04            # black border of the tag in world.sdf (0.05 m plate x 0.80)
+    desired_side_px: 40.0
+    fps: 30.0
+    actuator_tau: 0.05          # MoveIt Servo / controller lag used by the motion estimator
+    delay_frames: 1
+    max_skip: 3                 # frames held without processing (event trigger)
+    use_roi: true
+    depth_scale: 0.0            # 0 = auto
+    stats_period_s: 10.0
+
+target_mover:
+  ros__parameters:
+    use_sim_time: true
+    scenario: 1
+    model_name: red_cube
+    world: default
+    radius: 0.10
+    center_x: -0.55
+    center_y: 0.0
+    z: 1.04
+    angular_speed: 0.2
+    ship_scale: 1.0
+    period: 0.1

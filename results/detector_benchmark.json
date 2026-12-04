@@ -1,0 +1,23 @@
+{
+  "opencv": "5.0.0",
+  "threads": 1,
+  "full_frame": {
+    "median_ms": 2.4537770000279124,
+    "mean_ms": 2.719031754168858,
+    "p95_ms": 3.8704991495251306,
+    "detection_rate": 1.0,
+    "corner_err_px_median": 0.6419063835611496,
+    "corner_err_px_p95": 1.0103036355555202,
+    "frames": 1200
+  },
+  "roi_tracking": {
+    "median_ms": 0.3751655003725318,
+    "mean_ms": 0.41291691331707625,
+    "p95_ms": 0.5970720995719603,
+    "detection_rate": 1.0,
+    "corner_err_px_median": 0.6419063835611496,
+    "corner_err_px_p95": 1.0102923821985865,
+    "frames": 1200
+  },
+  "speedup_median": 6.540518777956291
+}

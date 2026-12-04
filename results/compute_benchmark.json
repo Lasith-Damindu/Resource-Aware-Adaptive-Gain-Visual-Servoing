@@ -1,0 +1,83 @@
+{
+  "machine": "x86_64, 2 cpu",
+  "python": "3.13.18",
+  "results": [
+    {
+      "method": "RA-AVS balanced",
+      "act_us_median": 9.268000212614425,
+      "act_us_p95": 308.5778994773136,
+      "cpu_us_per_step": 101.49519777777856,
+      "rss_mb_peak": 39.44921875,
+      "rss_mb_after_import": 32.04296875,
+      "rss_mb_baseline": 30.5625,
+      "n_params": 10,
+      "steps": 900
+    },
+    {
+      "method": "RA-AVS accuracy",
+      "act_us_median": 7.108499630703591,
+      "act_us_p95": 231.69355026766425,
+      "cpu_us_per_step": 78.16913111111086,
+      "rss_mb_peak": 39.48828125,
+      "rss_mb_after_import": 31.9921875,
+      "rss_mb_baseline": 30.51171875,
+      "n_params": 10,
+      "steps": 900
+    },
+    {
+      "method": "Fixed gain",
+      "act_us_median": 51.46199964656262,
+      "act_us_p95": 86.79080006004364,
+      "cpu_us_per_step": 57.24332555555569,
+      "rss_mb_peak": 38.171875,
+      "rss_mb_after_import": 30.52734375,
+      "rss_mb_baseline": 30.390625,
+      "n_params": 1,
+      "steps": 900
+    },
+    {
+      "method": "Adaptive exp. gain",
+      "act_us_median": 69.82900004004478,
+      "act_us_p95": 138.9636503063229,
+      "cpu_us_per_step": 82.60476333333402,
+      "rss_mb_peak": 38.15234375,
+      "rss_mb_after_import": 30.6328125,
+      "rss_mb_baseline": 30.37109375,
+      "n_params": 3,
+      "steps": 900
+    },
+    {
+      "method": "v1 CAQL (online, as deployed)",
+      "act_us_median": 8316.300500155194,
+      "act_us_p95": 11438.539650134771,
+      "cpu_us_per_step": 7662.655173333337,
+      "rss_mb_peak": 684.5625,
+      "rss_mb_after_import": 670.0703125,
+      "rss_mb_baseline": 30.40625,
+      "n_params": 2625,
+      "steps": 900
+    },
+    {
+      "method": "v1 CAQL (greedy, frozen)",
+      "act_us_median": 9542.07699987819,
+      "act_us_p95": 14352.441749724674,
+      "cpu_us_per_step": 8827.437193333333,
+      "rss_mb_peak": 681.9921875,
+      "rss_mb_after_import": 670.03125,
+      "rss_mb_baseline": 30.375,
+      "n_params": 2625,
+      "steps": 900
+    },
+    {
+      "method": "v1 Q-learning (online, as deployed)",
+      "act_us_median": 66.73650023003574,
+      "act_us_p95": 96.06654975868878,
+      "cpu_us_per_step": 72.12963333333252,
+      "rss_mb_peak": 50.27734375,
+      "rss_mb_after_import": 47.5546875,
+      "rss_mb_baseline": 30.5234375,
+      "n_params": 117940,
+      "steps": 900
+    }
+  ]
+}

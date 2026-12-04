@@ -1,0 +1,53 @@
+{
+  "fixed_gain": {
+    "grid_val_cost": {
+      "0.5": 3.853098819502547,
+      "1": 2.2953336751882936,
+      "1.5": 1.7238284465507976,
+      "2": 1.4651736579397205,
+      "3": 1.2540855301364133,
+      "4": 1.177222294747667,
+      "5": 1.1415992378248936,
+      "6": 1.1220795606519578,
+      "8": 1.1018164573810598,
+      "10": 1.0913328946669882,
+      "12": 1.0848090917630437,
+      "15": 1.0787940031865515,
+      "20": 1.0734859485655754,
+      "25": 1.0709755427922911,
+      "30": 1.0696385232502486,
+      "40": 1.0689017419347078
+    },
+    "best_lambda": 40
+  },
+  "adaptive_exp": {
+    "best": {
+      "l0": 32,
+      "linf": 16,
+      "slope0": 5
+    },
+    "best_val_cost": 1.069338715946919,
+    "n_grid": 130
+  },
+  "caql_ref": {
+    "cpu_s": 491.260862182,
+    "wall_s": 480.595607257,
+    "env_steps": 90000,
+    "episodes": 300,
+    "train_failures": 0,
+    "grad_updates": 998
+  },
+  "caql_dense": {
+    "status": "stopped by the author after 100 of 300 training episodes because of run time (about 28 ms of wall time per control step on this 2-core machine); not evaluated",
+    "last_log_line": "caql_dense: episode 100/300, failures so far 0"
+  },
+  "qlearning": {
+    "cpu_s": 32.242605837000006,
+    "wall_s": 32.52200975900041,
+    "env_steps": 90000,
+    "episodes": 300,
+    "train_failures": 0,
+    "grad_updates": 0,
+    "epsilon_end": 0.2
+  }
+}

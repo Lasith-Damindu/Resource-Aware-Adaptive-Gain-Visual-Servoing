@@ -1,0 +1,9 @@
+{
+  "episodes_per_method": 540,
+  "cpu_s": {
+    "v1 CAQL (online, as deployed)": 1575.456125883,
+    "v1 CAQL (greedy, frozen)": 1396.1657969860003,
+    "v1 Q-learning (online, as deployed)": 53.47572404099992
+  },
+  "note": "batched methods run all episodes vectorised; v1 agents run one by one"
+}
